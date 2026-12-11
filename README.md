@@ -27,7 +27,7 @@ Online-Fix files and Steam’s `-onlinefix` launch option do different things. F
 ## Downloads and requirements
 
 - **Setup** (`OnlineFixManager-Setup.exe`): recommended for installation or upgrade.
-- **Portable** (`OnlineFixManager-Portable-1.0.7.3.rar`): extract the whole folder and run `OnlineFixManager.exe`.
+- **Portable** (`OnlineFixManager-Portable-X.X.X.X.rar`): extract the whole folder and run `OnlineFixManager.exe`.
 - **SHA256SUMS.txt**: verify the download before opening it.
 
 Requires Windows 10 or 11. Edge is used for browser-assisted features. An Online-Fix session is needed for downloads; Steam is needed only for Steam-specific actions. 7-Zip is recommended for RAR extraction. The release uses a self-issued certificate, so Windows may show an unknown-publisher warning.
